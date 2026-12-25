@@ -1,93 +1,23 @@
-# Hi, I'm Abhinav Kumar
+# Abhinav Kumar
 
-### Cybersecurity Student | Python | Linux | C++ | AI
+B.Tech CSE (Cybersecurity) student at Quantum University, Roorkee. Focusing on Linux system hardening, kernel/eBPF telemetry, application security, and applied Python tooling. Part-time Python & AI/ML instructor at [SCEF](https://scef.in/).
 
-I'm a cybersecurity student interested in building practical
-security tools, Linux systems, and AI-powered security solutions.
+[Portfolio](https://abhinav-cyber-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhinav-kumar-linkdin/) · [Email](mailto:abhinavkrai0@gmail.com)
 
-## What I'm Working On
+---
 
-- Cybersecurity and penetration testing fundamentals
-- Linux and system programming
-- Python automation and security tooling
-- AI/ML applications in cybersecurity
-- Building my own Linux-based security projects
+### Selected Projects
 
-## Tech Stack
+- **[ArxOS](https://github.com/hashtagger01/arxos)** — Security-hardened Alpine-based `x86_64` Linux distribution featuring KSPP kernel config, `sysctl` lockdown, AppArmor profiles (`firefox`, `nmap`, `zenmap`, daemon default), an eBPF syscall monitor (`execve`, `connect`, sensitive `openat`), post-boot `security_audit.sh`, and a Unix-socket local AI daemon.
+- **[Hardened Cybersecurity Portfolio](https://github.com/hashtagger01/abhinav-cyber-portfolio)** — Next.js + TypeScript portfolio configured with strict Content Security Policy (`frame-ancestors 'none'`, `object-src 'none'`), HSTS preload, `Permissions-Policy`, and protocol-allowlist URL sanitization.
+- **[India Property Intelligence](https://github.com/hashtagger01/india-property-intelligence)** — Full-stack FastAPI, Leaflet.js, and XGBoost/Scikit-learn geolocation estimator with security-header middleware and rate-limited Nominatim reverse geocoding.
+- **[RF Signal & Connectome Graph Benchmark](https://github.com/hashtagger01/connectome_benchmark_project)** — Experimental Python scripts for RTL-SDR RF signal power measurement (`pyrtlsdr`) and degree-preserving null-topology verification (`networkx`).
+- **[3D Hand-Gesture Controller](https://github.com/hashtagger01/scef)** — Real-time MediaPipe + OpenCV + NumPy 3D wireframe controller built for classroom demonstrations.
 
-### Languages
-Python • C++ • JavaScript • TypeScript
+---
 
-### Cybersecurity
-Linux • Networking • OSINT • Web Security • Security Automation
+### Technical Stack
 
-### Tools
-Git • GitHub • Linux • VS Code • Wireshark
-
-## Featured Projects
-
-### Custom Unix Shell
-A Unix-like shell implemented in C++ to understand
-process management, commands, and operating-system concepts.
-
-### Cyber Portfolio
-My personal developer and cybersecurity portfolio.
-
-### [Future Security Project]
-A practical cybersecurity project demonstrating
-[what it actually does].
-
-## Currently Learning
-
-Cybersecurity • Linux Internals • Networking • AI/ML
-
-## Connect
-
-[LinkedIn](# Hi, I'm Abhinav Kumar
-
-### Cybersecurity Student | Python | Linux | C++ | AI
-
-I'm a cybersecurity student interested in building practical
-security tools, Linux systems, and AI-powered security solutions.
-
-## What I'm Working On
-
-- Cybersecurity and penetration testing fundamentals
-- Linux and system programming
-- Python automation and security tooling
-- AI/ML applications in cybersecurity
-- Building my own Linux-based security projects
-
-## Tech Stack
-
-### Languages
-Python • C++ • JavaScript • TypeScript
-
-### Cybersecurity
-Linux • Networking • OSINT • Web Security • Security Automation
-
-### Tools
-Git • GitHub • Linux • VS Code • Wireshark
-
-## Featured Projects
-
-### Custom Unix Shell
-A Unix-like shell implemented in C++ to understand
-process management, commands, and operating-system concepts.
-
-### Cyber Portfolio
-My personal developer and cybersecurity portfolio.
-
-### [Future Security Project]
-A practical cybersecurity project demonstrating
-[what it actually does].
-
-## Currently Learning
-
-Cybersecurity • Linux Internals • Networking • AI/ML
-
-## Connect
-
-[LinkedIn](www.linkedin.com/in/abhinav-kumar-linkdin)
-[Instagram](https://www.instagram.com/abhin_avkrai0)
-[Portfolio](https://abhinav-cyber-portfolio.vercel.app/))
+- **Security & Linux:** Alpine/Ubuntu Linux, AppArmor MAC, eBPF (`libbpf`), `sysctl` Hardening, Network Reconnaissance, VAPT, Nmap, Wireshark, Burp Suite, Metasploit
+- **Languages:** Python, C, C++, Bash, TypeScript, JavaScript, SQL
+- **Tools & Frameworks:** Docker, Docker Compose, Git, FastAPI, Next.js, NumPy, Pandas, Scikit-learn, XGBoost, NetworkX
